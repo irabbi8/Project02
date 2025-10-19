@@ -80,11 +80,11 @@
 
 ## Font Breakdown
 ##### Header
-- Poppins Bold 22 in brand (f22 fw-bold)
+- Poppins Bold 14-22 in brand (textHeaderBrand fw-bold)
 - Poppins Medium 16 in menu (fs-6 fw-medium)
 
 ##### Carousel
-- Poppins Semibold 48 in h1 (f48 fw-semibold)
+- Poppins Semibold 24-48 in h1 (textCarouselH fw-semibold)
 - Poppins Light 16 in p (fs-6 fw-light)
 - Poppins Bold 16 in b (fs-6 fw-bold)
 
@@ -92,12 +92,12 @@
 - Poppins Medium 14 in p (f14 fw-medium)
 
 ##### Image-Text Section
-- Poppins Bold 38 in h2 (f38 fw-bold)
+- Poppins Bold 19-38 in h2 (textImageSecH fw-bold)
 - Poppins Bold 16 in p (fs-6 fw-bold)
 - Poppins Bold 16 in b (fs-6 fw-bold)
 
 ##### Package Section
-- Poppins Semibold 38 in title (f38 fw-semibold)
+- Poppins Semibold 19-38 in title (textSecTitle fw-semibold)
 - Roboto Bold 36 in in h3 (f36 fw-bold)
 - Roboto Bold 28 in h4 (fs-3 fw-bold)
 - Poppins Regular 15 in p1 (f15 fw-normal)
@@ -105,15 +105,15 @@
 - Roboto Bold 15 in b (f15 fw-bold)
 
 ##### Client Section
-- Poppins Semibold 38 in title (f38 fw-semibold)
+- Poppins Semibold 19-38 in title (textSecTitle fw-semibold)
 - Poppins Regular 16 in p1 (fs-6 fw-normal)
 - Poppins Semibold 14 in p2 (f14 fw-semibold)
 - Poppins Semibold 14 in p3 (f14 fw-semibold)
 
 ##### FAQ Section
-- Poppins Semibold 38 in title (f38 fw-semibold)
-- Inter Medium 20 in h2 (fs-5 fw-medium)
-- Inter Regular 16 in p (fs-6 fw-normal)
+- Poppins Semibold 19-38 in title (textSecTitle fw-semibold)
+- Inter Medium 16-20 in h2 (textFaqQ fw-medium)
+- Inter Regular 14-16 in p (textFaqA fw-normal)
 
 ##### Footer
 - Manrope Regular 14 in p (f14 fw-normal)
